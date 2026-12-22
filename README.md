@@ -150,28 +150,7 @@ A project concept for detecting waste in public places and supporting automated 
 </table>
 
 
-# 📊 GITHUB ANALYTICS
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=786Imrankhan&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-streak-stats.demolab.com?user=786Imrankhan&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=786Imrankhan&layout=compact&theme=radical&hide_border=true&langs_count=8" />
-</p>
-
----
-
-# 📈 CONTRIBUTION ACTIVITY
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=786Imrankhan&theme=redical&hide_border=true&area=true" />
-</p>
-
----
-
----
 
 # 📊 GITHUB STATISTICS
 
@@ -194,8 +173,51 @@ A project concept for detecting waste in public places and supporting automated 
   alt="GitHub Streak"/>
 </p>
 
-# 🏆 GITHUB TROPHIES
+# 🏆 GITHUB ACHIEVEMENTS
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=786Imrankhan&theme=radical&no-frame=true&row=1&column=6" width="100%" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=786Imrankhan&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"
+    width="100%"
+    alt="GitHub Trophies"
+  />
 </p>
+
+---
+
+# 👨‍💻 DEVELOPER JOURNEY
+
+```text
+2025  → Software Development Internship at Wipro
+2026  → Pursuing Master of Computer Applications (MCA)
+      → Building Flutter and Firebase applications
+      → Exploring Machine Learning and AI
+      → Learning Cloud Computing and AWS
+      → Developing cybersecurity projects
+```
+
+---
+
+# 📬 CONNECT WITH ME
+
+<p align="center">
+  <a href="https://github.com/786Imrankhan">
+    <img src="https://img.shields.io/badge/GitHub-786Imrankhan-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/k-imrankhan/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=786Imrankhan&style=for-the-badge&color=E3261B&label=PROFILE+VISITORS"/>
+</p>
+
+<h3 align="center">
+  ⚡ THINK BIG. BUILD BETTER. INNOVATE ALWAYS.
+</h3>
+
+<p align="center">
+  <i>Building Ideas Into Reality.</i>
+</p>
+
