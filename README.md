@@ -171,6 +171,29 @@ A project concept for detecting waste in public places and supporting automated 
 
 ---
 
+---
+
+# 📊 GITHUB STATISTICS
+
+<p align="center">
+  <img height="180em"
+  src="https://github-readme-stats.vercel.app/api?username=786Imrankhan&show_icons=true&theme=dark&hide_border=true&title_color=E3261B&icon_color=E3261B&text_color=ffffff&bg_color=0d1117"
+  alt="GitHub Stats"/>
+  <img height="180em"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=786Imrankhan&layout=compact&theme=dark&hide_border=true&title_color=E3261B&text_color=ffffff&bg_color=0d1117"
+  alt="Top Languages"/>
+</p>
+
+---
+
+# 🔥 CONTRIBUTION STREAK
+
+<p align="center">
+  <img width="75%"
+  src="https://streak-stats.demolab.com?user=786Imrankhan&theme=dark&hide_border=true&ring=E3261B&fire=E3261B&currStreakLabel=E3261B"
+  alt="GitHub Streak"/>
+</p>
+
 # 🏆 GITHUB TROPHIES
 
 <p align="center">
