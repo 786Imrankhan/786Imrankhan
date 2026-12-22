@@ -221,3 +221,63 @@ A project concept for detecting waste in public places and supporting automated 
   <i>Building Ideas Into Reality.</i>
 </p>
 
+
+---
+
+# 🖥️ DEVELOPER TERMINAL
+
+```bash
+┌──(imrankhan㉿developer)-[~]
+└─$ whoami
+
+Imrankhan K.
+MCA Student | Software Developer
+Chennai, Tamil Nadu, India
+
+┌──(imrankhan㉿developer)-[~]
+└─$ education
+
+Master of Computer Applications (MCA)
+B.S. Abdur Rahman Crescent Institute of Science and Technology
+
+B.Sc. Computer Science
+CGPA: 8.97 / 10
+
+┌──(imrankhan㉿developer)-[~]
+└─$ currently_learning
+
+- Flutter & Firebase
+- AWS Cloud Computing
+- Artificial Intelligence
+- Machine Learning
+- Cybersecurity
+- Database Management
+
+┌──(imrankhan㉿developer)-[~]
+└─$ mission
+
+Building meaningful applications.
+Solving real-world problems through technology.
+Turning ideas into reality.
+```
+
+---
+
+# 🚀 WHAT'S NEXT?
+
+- Building intelligent applications.
+- Exploring cloud technologies.
+- Developing secure software.
+- Improving my development skills every day.
+
+<p align="center">
+  <b>CODE. CREATE. INNOVATE.</b>
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:E3261B,100:0E0E10&height=120&section=footer"
+    width="100%"
+    alt="Cinematic footer"
+  />
+</p>
