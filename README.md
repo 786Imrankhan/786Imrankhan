@@ -1,20 +1,28 @@
+
+<!-- CINEMATIC PROFILE BANNER -->
 <p align="center">
-  <img src="assets/banner-dark.png" width="100%" alt="Imrankhan GitHub Banner"/>
+  <img src="assets/banner-dark.png"
+       width="100%"
+       alt="Imrankhan K. - Developer Banner"/>
 </p>
-<h1 align="center">IMRANKHAN K.</h1>
 
-<h3 align="center">Software Developer | AI & Machine Learning | Cybersecurity</h3>
+<h1 align="center">Hi, I'm Imrankhan K. 👋</h1>
+
+<h3 align="center">
+  Software Developer | AI & ML Enthusiast | Cybersecurity Explorer
+</h3>
 
 <p align="center">
-  Building ideas into reality. Turning code into meaningful experiences.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=E3261B&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Flutter+%26+Cloud+Application+Developer;AI+%26+Machine+Learning+Enthusiast;Exploring+Cybersecurity;Turning+Ideas+Into+Applications"
+       alt="Typing SVG"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/786Imrankhan">
-    <img src="https://img.shields.io/badge/GitHub-786Imrankhan-151518?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-786Imrankhan-black?style=for-the-badge&logo=github"/>
   </a>
   <a href="https://www.linkedin.com/in/k-imrankhan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
 
@@ -32,4 +40,4 @@ Hello! I'm **Imrankhan K.**, an MCA student and aspiring Software Developer from
 - ☁️ Learning AWS and Cloud Technologies.
 - 🏢 Completed an internship at Wipro Limited.
 
-**My Philosophy:** Think creatively. Build intelligently. Secure everything.
+**My philosophy:** Think creatively. Build intelligently. Secure everything.
