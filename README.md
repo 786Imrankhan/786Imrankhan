@@ -82,6 +82,74 @@ Hello! I'm **Imrankhan K.**, an MCA student and aspiring Software Developer from
 
 ---
 
+---
+
+# 🚀 FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">🛡️ SecureClick</h3>
+<p align="center">
+<strong>ML-Powered Phishing URL Detection</strong>
+</p>
+<p>
+A machine learning-powered browser extension that detects phishing URLs in real time using URL feature analysis and explainable AI.
+</p>
+<p><strong>Tech:</strong> Python, Flask, Scikit-learn, JavaScript, Machine Learning, SHAP</p>
+<p align="center">
+<a href="https://github.com/786Imrankhan/secureclick">
+View Project →
+</a>
+</p>
+</td>
+<td width="50%">
+<h3 align="center">🎓 Nilgiri EMIS</h3>
+<p align="center">
+<strong>AI-Based Student Dropout Prediction</strong>
+</p>
+<p>
+An ML-driven educational management system designed to identify students at risk of dropping out and support early intervention.
+</p>
+<p><strong>Tech:</strong> React, TypeScript, Python, Machine Learning, Supabase</p>
+<p align="center">
+<a href="https://github.com/786Imrankhan/nilgiri-nurture">
+View Project →
+</a>
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<h3 align="center">🚕 Ride Booking Application</h3>
+<p align="center">
+<strong>Flutter & Firebase Ride Booking</strong>
+</p>
+<p>
+A real-time ride booking application with passenger and driver modules, authentication, location tracking and ride management.
+</p>
+<p><strong>Tech:</strong> Flutter, Dart, Firebase, Firestore, Realtime Database</p>
+<p align="center">
+<a href="https://github.com/786Imrankhan/Ride-Booking-App">
+View Project →
+</a>
+</p>
+</td>
+<td width="50%">
+<h3 align="center">♻️ Smart Waste Management</h3>
+<p align="center">
+<strong>AI-Based Public Place Waste Detection</strong>
+</p>
+<p>
+A project concept for detecting waste in public places and supporting automated penalty management.
+</p>
+<p><strong>Tech:</strong> AI, Machine Learning, Computer Vision</p>
+</td>
+</tr>
+</table>
+
+
 # 📊 GITHUB ANALYTICS
 
 <p align="center">
