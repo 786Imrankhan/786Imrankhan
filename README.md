@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/banner-dark.png" width="100%" alt="Imrankhan GitHub Banner"/>
+</p>
 <h1 align="center">IMRANKHAN K.</h1>
 
 <h3 align="center">Software Developer | AI & Machine Learning | Cybersecurity</h3>
