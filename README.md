@@ -41,3 +41,41 @@ Hello! I'm **Imrankhan K.**, an MCA student and aspiring Software Developer from
 - 🏢 Completed an internship at Wipro Limited.
 
 **My philosophy:** Think creatively. Build intelligently. Secure everything.
+
+---
+
+# ⚡ TECH STACK & TECHNOLOGIES
+
+### 💻 Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" />
+</p>
+
+### 🌐 Web Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,bootstrap" />
+</p>
+
+### 📱 App Development & Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,flask,spring" />
+</p>
+
+### ☁️ Cloud & Database
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,mysql,postgres,supabase,mongodb" />
+</p>
+
+### 🔐 Cybersecurity & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,postman" />
+</p>
+
+---
+
+### 🧠 CURRENTLY LEARNING
+
+- Artificial Intelligence & Machine Learning
+- Cloud Application Development with AWS
+- Web Application Security
+- Data Analytics and Database Management
