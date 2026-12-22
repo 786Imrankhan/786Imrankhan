@@ -79,3 +79,32 @@ Hello! I'm **Imrankhan K.**, an MCA student and aspiring Software Developer from
 - Cloud Application Development with AWS
 - Web Application Security
 - Data Analytics and Database Management
+
+---
+
+# 📊 GITHUB ANALYTICS
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=786Imrankhan&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-streak-stats.demolab.com?user=786Imrankhan&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=786Imrankhan&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+</p>
+
+---
+
+# 📈 CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=786Imrankhan&theme=redical&hide_border=true&area=true" />
+</p>
+
+---
+
+# 🏆 GITHUB TROPHIES
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=786Imrankhan&theme=radical&no-frame=true&row=1&column=6" width="100%" />
+</p>
