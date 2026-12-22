@@ -173,17 +173,7 @@ A project concept for detecting waste in public places and supporting automated 
   alt="GitHub Streak"/>
 </p>
 
-# 🏆 GITHUB ACHIEVEMENTS
 
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=786Imrankhan&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"
-    width="100%"
-    alt="GitHub Trophies"
-  />
-</p>
-
----
 
 # 👨‍💻 DEVELOPER JOURNEY
 
